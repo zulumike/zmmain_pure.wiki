@@ -8,3 +8,13 @@ Opprettet prosjektet. Lagt inn basic html forside med en navigerings-meny både 
 Fulgt guide her: https://volodymyrzh.medium.com/building-a-responsive-navigation-bar-with-css-593ffdb26887
 Endret litt på styling.
 Kjørt initial commit til github.
+
+* 25.09.2024
+Fortsatte litt på styling av meny.
+La til sider for Kunder, Ordrer, Faktura, Billag og admin
+Commit
+Laget en midlertidig "database" for kunder. json-fil. Laget funksjon i fil dbfunctions.js for å hente kunder. Denne returnerer et array
+i costomerlist.js, så brukes denne funksjonen til å hente og presentere kunder.
+Commit
+Neste er å legge til et skjema for å legge til kunder, samt mulighet for å redigere og slette kunder.
+Tenker også å endre navigering slik at nav.js bruker getelementbyid istedenfor queryselector da det er mer effektivt. Må da legge til id på noen elementer.
