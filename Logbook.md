@@ -15,14 +15,14 @@ Ikke sikkert azure functions gjør jobben, men plan b er å bygge backend vha no
 
 Commit
 
-Laget en midlertidig "database" for kunder. json-fil. Laget funksjon i fil dbfunctions.js for å hente kunder. Denne returnerer et array
+> Laget en midlertidig "database" for kunder. json-fil. Laget funksjon i fil dbfunctions.js for å hente kunder. Denne returnerer et array
 i costomerlist.js, så brukes denne funksjonen til å hente og presentere kunder.
 
 Commit
 
 * 30.09.2024
-Opprettet newcustomer.html og laget skjema for å lagre kunde
-Lagt på litt styling.
+> Opprettet newcustomer.html og laget skjema for å lagre kunde
+> Lagt på litt styling.
 
 Commit
 
