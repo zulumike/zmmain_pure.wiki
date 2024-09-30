@@ -14,6 +14,7 @@ Fortsatte litt på styling av meny.
 La til sider for Kunder, Ordrer, Faktura, Billag og admin
 
 Commit
+
 Laget en midlertidig "database" for kunder. json-fil. Laget funksjon i fil dbfunctions.js for å hente kunder. Denne returnerer et array
 i costomerlist.js, så brukes denne funksjonen til å hente og presentere kunder.
 
@@ -23,6 +24,7 @@ Commit
 Lagt på litt styling.
 
 Commit
+
 Gjenstår å lage funksjon for å faktisk lagre data.
 Neste er å lage mulighet for å redigere og slette kunder.
 Tenker også å endre navigering slik at nav.js bruker getelementbyid istedenfor queryselector da det er mer effektivt. Må da legge til id på noen elementer.
