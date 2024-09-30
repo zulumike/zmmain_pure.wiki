@@ -20,7 +20,8 @@ i costomerlist.js, så brukes denne funksjonen til å hente og presentere kunder
 
 Commit
 
-* Opprettet newcustomer.html og laget skjema for å lagre kunde
+* 30.09.2024
+Opprettet newcustomer.html og laget skjema for å lagre kunde
 Lagt på litt styling.
 
 Commit
