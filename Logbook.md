@@ -34,6 +34,9 @@ Commit
 > Hentet primary connection string fra cosmos db og kjørte kommando $env:DATABASE_CONNECTION_STRING='<primary connection string>
 > Deretter swa db init --database-type cosmosdb_nosql --cosmosdb_nosql-database settemmaskin
 > Dette oppretter mappe swa-db-connections med filene staticwebapp.database.config.json og staticwebapp.database.schema.gql
+> Endret litt på filene her i henhold til tutorial.
+> App må nå startes med følgende kommando: swa start --data-api-location swa-db-connections
+> app ligger da på http://locahost:4280
 
 Gjenstår å lage funksjon for å faktisk lagre data.
 Neste er å lage mulighet for å redigere og slette kunder.
