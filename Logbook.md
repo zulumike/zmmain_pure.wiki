@@ -30,6 +30,10 @@ Commit
 > Opprettet azure static web app og deployed via github
 > Opprettet cosmos db i samme resource group
 > følger tutorial for å ordne connection til db fra static web app: https://learn.microsoft.com/en-us/azure/static-web-apps/database-azure-cosmos-db?tabs=powershell
+> Oppretter database settemmaskin og container customers og legger inn noe test-data
+> Hentet primary connection string fra cosmos db og kjørte kommando $env:DATABASE_CONNECTION_STRING='<primary connection string>
+> Deretter swa db init --database-type cosmosdb_nosql --cosmosdb_nosql-database settemmaskin
+> Dette oppretter mappe swa-db-connections med filene staticwebapp.database.config.json og staticwebapp.database.schema.gql
 
 Gjenstår å lage funksjon for å faktisk lagre data.
 Neste er å lage mulighet for å redigere og slette kunder.
