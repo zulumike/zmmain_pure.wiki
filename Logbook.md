@@ -26,6 +26,11 @@ Commit
 
 Commit
 
+> Startet prosess med å kunne lagre til database
+> Opprettet azure static web app og deployed via github
+> Opprettet cosmos db i samme resource group
+> følger tutorial for å ordne connection til db fra static web app: https://learn.microsoft.com/en-us/azure/static-web-apps/database-azure-cosmos-db?tabs=powershell
+
 Gjenstår å lage funksjon for å faktisk lagre data.
 Neste er å lage mulighet for å redigere og slette kunder.
 Tenker også å endre navigering slik at nav.js bruker getelementbyid istedenfor queryselector da det er mer effektivt. Må da legge til id på noen elementer.
