@@ -44,6 +44,8 @@ Commit
 > Slettet ivhertfall denne fila og da gikk deploy gjennom
 > Måtte connecte database til static web app i hht tutorial for at database-oppslag skulle fungere
 > Lokalt måtte jeg også sette env variable på nytt, da denne tydeligvis bare ligger i memory.
+> Startet med å lage funksjon for å hente et enkelt dokument, men dette viser seg å være vanskelig
+> Mener jeg følger tutorial, men får 404 (not found).
 
 Gjenstår å lage funksjon for å faktisk lagre data.
 Neste er å lage mulighet for å redigere og slette kunder.
