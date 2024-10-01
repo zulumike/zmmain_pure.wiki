@@ -38,6 +38,13 @@ Commit
 > App må nå startes med følgende kommando: swa start --data-api-location swa-db-connections
 > app ligger da på http://locahost:4280
 
+* 01.10.2024
+> Får feil ved deploy til azure etter siste endringer
+> Kan virke som at det er pga package.lock.json som lå på rota etter jeg startet å lage api functions som jeg senere tok bort
+> Slettet ivhertfall denne fila og da gikk deploy gjennom
+> Måtte connecte database til static web app i hht tutorial for at database-oppslag skulle fungere
+> Lokalt måtte jeg også sette env variable på nytt, da denne tydeligvis bare ligger i memory.
+
 Gjenstår å lage funksjon for å faktisk lagre data.
 Neste er å lage mulighet for å redigere og slette kunder.
 Tenker også å endre navigering slik at nav.js bruker getelementbyid istedenfor queryselector da det er mer effektivt. Må da legge til id på noen elementer.
