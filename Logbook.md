@@ -2,6 +2,9 @@ Startet prosjekt der tanken er å bygge en nettside for regnskap og fakturering
 Denne gang med basic html, css og js.
 Publisere i azure static web app og bruke azure functions som backend til å snakke med database smtp m.m
 Ikke sikkert azure functions gjør jobben, men plan b er å bygge backend vha node js. Må da publisere i azure web app istedenfor.
+Diverse lesestoff:
+Graphql: http://spec.graphql.org/October2021/#sec-Language.Operations
+
 
 * 24.09.2024
 > Opprettet prosjektet. Lagt inn basic html forside med en navigerings-meny både for desktop og mobil.
@@ -46,6 +49,26 @@ Commit
 > Lokalt måtte jeg også sette env variable på nytt, da denne tydeligvis bare ligger i memory.
 > Startet med å lage funksjon for å hente et enkelt dokument, men dette viser seg å være vanskelig
 > Mener jeg følger tutorial, men får 404 (not found).
+
+* 02.10.2024
+> Fant ut av feil på graphql query. Det er tydeligvis ikke tilfeldig hva slags variabel man bruker i query.
+const gql = `
+      query getById($id: ID!) {
+        customers_by_pk(id: $id) {
+          id
+          name
+        }
+      }`;
+> Her MÅ customers_by_pk være navnet på container + _by_pk for at det skal fungere
+> Er også veldig viktig å sørge for at schema er i henhold. Og hvis legge til ekstra type (for underobjekter), så må disse defineres også i staticwebapp.database.config.json fila under entities. ref: https://github.com/Azure/static-web-apps/issues/1498
+> La til en container for company, der man i teorien kan ha flere firma, men i første omgang ordner jeg kun ett og legger inn diverse info der pluss
+> nummerserie info (siste id)
+> La til funksjon for å lagre ny kunde, der en da henter siste brukte id og legger til 1 før den lagrer.
+> Commit
+
+Må legge til created_by data
+Og kanskje knytte company til customer (og andre registre senere). Sette en egen egenskap på customer som heter company og sette inn company_id der.
+Må da sørge for unike id på alle registre på et vis....
 
 Gjenstår å lage funksjon for å faktisk lagre data.
 Neste er å lage mulighet for å redigere og slette kunder.
