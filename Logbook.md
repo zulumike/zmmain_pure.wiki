@@ -69,6 +69,7 @@ const gql = `
 * 03.10.2024
 > Lagt til funksjon for delete customer. Men ikke implementert ferdig.
 > Lagt til slik at når man trykker på en kunde får man opp skjema hvor man kan endre kunden.
+> Commit
 
 Neste er å skrive om editcustomer.js slik at kunde-data blir oppdatert. Samt legge til felt for updated og updated_by
 I tillegg implementere sletting av kunde. Vurdere hvorvidt data faktisk skal slettes, eller bare merkes som slettes. Må i såfall legge til filter på visninger for å ikke vise slettede kunder.
