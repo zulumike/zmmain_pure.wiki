@@ -66,10 +66,17 @@ const gql = `
 > La til funksjon for å lagre ny kunde, der en da henter siste brukte id og legger til 1 før den lagrer.
 > Commit
 
+* 03.10.2024
+> Lagt til funksjon for delete customer. Men ikke implementert ferdig.
+> Lagt til slik at når man trykker på en kunde får man opp skjema hvor man kan endre kunden.
+
+Neste er å skrive om editcustomer.js slik at kunde-data blir oppdatert. Samt legge til felt for updated og updated_by
+I tillegg implementere sletting av kunde. Vurdere hvorvidt data faktisk skal slettes, eller bare merkes som slettes. Må i såfall legge til filter på visninger for å ikke vise slettede kunder.
+
 Må legge til created_by data
 Og kanskje knytte company til customer (og andre registre senere). Sette en egen egenskap på customer som heter company og sette inn company_id der.
 Må da sørge for unike id på alle registre på et vis....
 
-Gjenstår å lage funksjon for å faktisk lagre data.
-Neste er å lage mulighet for å redigere og slette kunder.
 Tenker også å endre navigering slik at nav.js bruker getelementbyid istedenfor queryselector da det er mer effektivt. Må da legge til id på noen elementer.
+
+På customeredit, så kan det være greit å ha mulighet for å se ordrer, faktura og noen nøkkeltall etterhvert
