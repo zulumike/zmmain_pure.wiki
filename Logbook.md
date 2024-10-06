@@ -75,9 +75,8 @@ const gql = `
 > Laget ferdig funksjon for oppdatering og sletting av kunde.
 > Endret slette funksjon til å sette egenskap deleted til true istedenfor å faktisk slette.
 > Commit
-
-Neste er å skrive om editcustomer.js slik at kunde-data blir oppdatert. Samt legge til felt for updated og updated_by
-I tillegg implementere sletting av kunde. Vurdere hvorvidt data faktisk skal slettes, eller bare merkes som slettes. Må i såfall legge til filter på visninger for å ikke vise slettede kunder.
+> Opprettet tilsvarende for products. Opprettet også modell for produktkategori, men sletter denne igjen, da kanskje ikke bruk for egentlig.
+> Commit.
 
 Må legge til created_by data
 Og kanskje knytte company til customer (og andre registre senere). Sette en egen egenskap på customer som heter company og sette inn company_id der.
