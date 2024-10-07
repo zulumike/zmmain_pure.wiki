@@ -107,11 +107,12 @@ const gql = `
 > Mulig det er fordi jeg da må aktivere custom authentication (noe som krever standard plan(koster penger)). https://learn.microsoft.com/en-us/azure/static-web-apps/authentication-custom?tabs=aad%2Cinvitations
 > La til created_by og updated_by. Henter info vha get api fra den innebygde authentication i azure static web app.
 > la til local.settings.json og la inn verdi for databaseconnection string der. Dette istedenfor å sette env i minnet. Gjenstår å teste om det fungerer etter en restart av pc.
+> Startet med å lage til opplegg for ordrer. Det meste er på plass. Men må finne en måte å hente kunde og da "gi" kunde-id til systemet for lagring.
+> Likedan hente opp Kundenavn når redigere +  i ordrelisten.
+> Commit
 
+Legge til "ventehjul"
 
-
-
-Må legge til created_by data
 Og kanskje knytte company til customer (og andre registre senere). Sette en egen egenskap på customer som heter company og sette inn company_id der.
 Må da sørge for unike id på alle registre på et vis....
 
