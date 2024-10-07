@@ -4,6 +4,9 @@ Publisere i azure static web app og bruke azure functions som backend til å sna
 Ikke sikkert azure functions gjør jobben, men plan b er å bygge backend vha node js. Må da publisere i azure web app istedenfor.
 Diverse lesestoff:
 Graphql: http://spec.graphql.org/October2021/#sec-Language.Operations
+Innebygd authentication: https://learn.microsoft.com/en-us/azure/static-web-apps/authentication-authorization
+og https://learn.microsoft.com/en-us/entra/identity-platform/howto-restrict-your-app-to-a-set-of-users
+
 
 
 * 24.09.2024
@@ -77,6 +80,36 @@ const gql = `
 > Commit
 > Opprettet tilsvarende for products. Opprettet også modell for produktkategori, men sletter denne igjen, da kanskje ikke bruk for egentlig.
 > Commit.
+
+* 07.10.2024
+> Lagt til authentication vha innebygd opplegg for azure static web app. følgende artikkel: https://learn.microsoft.com/en-us/azure/static-web-apps/authentication-authorization
+> La til staticwebapp.config.json og la til følgende:
+> {
+    "navigationFallback": {
+      "rewrite": "/index.html"
+    },
+    "routes": [
+      {
+        "route": "/*",
+        "allowedRoles": [ "authenticated" ]
+      }
+    ],
+    "responseOverrides": {
+      "401": {
+        "statusCode": 302,
+        "redirect": "/.auth/login/aad"
+      }
+    }
+  }
+> I tillegg fulgte jeg følgende artikkel for å sette at kun enkelte brukere har tilgang.
+> https://learn.microsoft.com/en-us/entra/identity-platform/howto-restrict-your-app-to-a-set-of-users
+> Litt usikker hvor godt dette funker. Får se an etterhvert. Bruker ikke så mye tid på dette akkurat nå...
+> Mulig det er fordi jeg da må aktivere custom authentication (noe som krever standard plan(koster penger)). https://learn.microsoft.com/en-us/azure/static-web-apps/authentication-custom?tabs=aad%2Cinvitations
+> La til created_by og updated_by. Henter info vha get api fra den innebygde authentication i azure static web app.
+> la til local.settings.json og la inn verdi for databaseconnection string der. Dette istedenfor å sette env i minnet. Gjenstår å teste om det fungerer etter en restart av pc.
+
+
+
 
 Må legge til created_by data
 Og kanskje knytte company til customer (og andre registre senere). Sette en egen egenskap på customer som heter company og sette inn company_id der.
