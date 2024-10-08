@@ -111,7 +111,13 @@ const gql = `
 > Likedan hente opp Kundenavn når redigere +  i ordrelisten.
 > Commit
 
-Legge til "ventehjul"
+* 08.10.2024
+> Lagt til en loader-funksjon som brukes når programmet venter på data-lesing eller data-skriving. Ventehjul laget vha css
+> Commit.
+> La til dagens dato i dato-input for ordre skjema.
+> Commit.
+> Endret ordre skjema slik at man får velge blant kunder (kun de som ikke er slettet).
+> Commit.
 
 Og kanskje knytte company til customer (og andre registre senere). Sette en egen egenskap på customer som heter company og sette inn company_id der.
 Må da sørge for unike id på alle registre på et vis....
