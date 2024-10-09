@@ -119,6 +119,15 @@ const gql = `
 > Endret ordre skjema slik at man får velge blant kunder (kun de som ikke er slettet).
 > Commit.
 
+* 09.10.2024
+> La til funksjon for å få med ordrelinjer på ordre.
+> Skjema for å legge inn ny varelinje ok. Men ikke ordnet lagring til array enda.
+> Ordnet også opplisting av eksisterende varelinjer.
+> Commit
+
+Litt usikker på om det bare skal være opplisting med mulighet for å slette, eller samme men med mulighet både til slette og redigere.
+Eller om alle linjer skal komme med skjema-inputs, slik at man kan redigere hver enkelt linje. Må også da legge til slette knapp for hver linje.
+
 Og kanskje knytte company til customer (og andre registre senere). Sette en egen egenskap på customer som heter company og sette inn company_id der.
 Må da sørge for unike id på alle registre på et vis....
 
