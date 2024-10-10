@@ -125,6 +125,10 @@ const gql = `
 > Ordnet også opplisting av eksisterende varelinjer.
 > Commit
 
+* 10.10.2024
+> Startet med å kunne redigere varelinjer. Ordnet slik at legge til varelinjer lagres til arrayet. Lagring av ordren funker foreløpig ikke!
+> Sliter også litt med å få populert varelinje-inputen.
+
 Litt usikker på om det bare skal være opplisting med mulighet for å slette, eller samme men med mulighet både til slette og redigere.
 Eller om alle linjer skal komme med skjema-inputs, slik at man kan redigere hver enkelt linje. Må også da legge til slette knapp for hver linje.
 
