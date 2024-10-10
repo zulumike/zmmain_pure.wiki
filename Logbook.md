@@ -126,10 +126,12 @@ const gql = `
 > Commit
 
 * 10.10.2024
-> Startet med å kunne redigere varelinjer. Ordnet slik at legge til varelinjer lagres til arrayet. Lagring av ordren funker foreløpig ikke!
-> Sliter også litt med å få populert varelinje-inputen.
+> Startet med å kunne redigere varelinjer. Ordnet slik at legge til varelinjer lagres til arrayet. Ordre lagres nå inklusive varelinjer.
+> Commit
 
-Kunde blir ikke lagret riktig når redigere ordren.
+Må få ordnet populering av produkt på varelinje input
+Vurdere å lagre ordresum for kjappere og enklere opplisting av sum på ordrelisten.
+Også legge til ordresum på siden for redigering av ordre.
 
 Litt usikker på om det bare skal være opplisting med mulighet for å slette, eller samme men med mulighet både til slette og redigere.
 Eller om alle linjer skal komme med skjema-inputs, slik at man kan redigere hver enkelt linje. Må også da legge til slette knapp for hver linje.
