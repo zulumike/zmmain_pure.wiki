@@ -129,12 +129,16 @@ const gql = `
 > Startet med å kunne redigere varelinjer. Ordnet slik at legge til varelinjer lagres til arrayet. Ordre lagres nå inklusive varelinjer.
 > Commit
 
-Må få ordnet populering av produkt på varelinje input
-Vurdere å lagre ordresum for kjappere og enklere opplisting av sum på ordrelisten.
-Også legge til ordresum på siden for redigering av ordre.
-
-Litt usikker på om det bare skal være opplisting med mulighet for å slette, eller samme men med mulighet både til slette og redigere.
-Eller om alle linjer skal komme med skjema-inputs, slik at man kan redigere hver enkelt linje. Må også da legge til slette knapp for hver linje.
+* 11.10.2024
+> Ordnet slik at ved valg av produkt så fylles pris og enhet ut
+> Ordnet slik at når man trykker på et tidligere innlagt produkt, så slettes det fra listen og havner i skjema, slik at man kan "redigere" det, evt bare slette.
+> Lagt til feltet sum på ordre-modellen og lagrer dette ved lagring av ordre.
+> Da er det raskere å presentere ordre-sum på ordrelisten.
+> Commit
+> Lagt til ordresum i ordreedit
+> Commit
+> Endret alle html-sider slik at de bruker en felles template for navbar.
+> Dette gjort vha kode i nav.js. Måtte legge til funksjon for å sette hvilken side som var aktiv
 
 Og kanskje knytte company til customer (og andre registre senere). Sette en egen egenskap på customer som heter company og sette inn company_id der.
 Må da sørge for unike id på alle registre på et vis....
