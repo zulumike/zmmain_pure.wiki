@@ -144,7 +144,11 @@ const gql = `
 > Samlet alle db-funksjoner i en dbfunctions.js fil i script mappa. Endret alle filer som brukte de gamle plasseringene (products, customer og order)
 > Startet på programmering av bilag.
 > I den forbindelse la jeg til et felt i company container som heter accounts. her skal kontoplanen ligge.
-> Mye ser ut til å nærme seg. Må fikse css for å få bedre utseende. Pluss at kontoplanen ikke legges til i listen over kontovalg i skjema.
+> Mye ser ut til å nærme seg. Må fikse css for å få bedre utseende.
+> Commit
+
+Må teste og utbedre lagring av bilagslinjer, bilagsredigering og sletting
+
 
 Og kanskje knytte company til customer (og andre registre senere). Sette en egen egenskap på customer som heter company og sette inn company_id der.
 Må da sørge for unike id på alle registre på et vis....
