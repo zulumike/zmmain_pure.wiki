@@ -140,6 +140,11 @@ const gql = `
 > Endret alle html-sider slik at de bruker en felles template for navbar.
 > Dette gjort vha kode i nav.js. Måtte legge til funksjon for å sette hvilken side som var aktiv
 
+* 14.10.2024
+> Samlet alle db-funksjoner i en dbfunctions.js fil i script mappa. Endret alle filer som brukte de gamle plasseringene (products, customer og order)
+> Startet på programmering av bilag.
+> I den forbindelse la jeg til et felt i company container som heter accounts. her skal kontoplanen ligge.
+
 Og kanskje knytte company til customer (og andre registre senere). Sette en egen egenskap på customer som heter company og sette inn company_id der.
 Må da sørge for unike id på alle registre på et vis....
 
