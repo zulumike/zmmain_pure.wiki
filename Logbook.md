@@ -147,8 +147,13 @@ const gql = `
 > Mye ser ut til å nærme seg. Må fikse css for å få bedre utseende.
 > Commit
 
-Må teste og utbedre lagring av bilagslinjer, bilagsredigering og sletting
+*15.10.2024
+> Gjort ferdig bilagsmodul (minus faktura-laging basert på kostnad (vassverk)
+> Commit.
 
+Må lage funksjon for å opprette faktura fra bilag. Men først lage selve faktura modulen tenker jeg, slik at oppretting av faktura er på plass.
+
+Må legge inn redigering av firma. Nr-serie, adresse, epost, kontoplan m.m.
 
 Og kanskje knytte company til customer (og andre registre senere). Sette en egen egenskap på customer som heter company og sette inn company_id der.
 Må da sørge for unike id på alle registre på et vis....
