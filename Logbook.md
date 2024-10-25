@@ -153,6 +153,9 @@ const gql = `
 > Opprettet modeller og container for invoices. Kopiert kode fra ordre. Endret navn til å reflektere faktura istedenfor ordre.
 > Commit
 
+* 25.10.2024
+> Fikset invoicelist og newinvoice
+
 Gjenstår å teste og feilrette. Samt legge til forfallsdato i skjema og funksjon for bokføring og sending. 
 
 Må lage funksjon for å opprette faktura fra bilag. Men først lage selve faktura modulen tenker jeg, slik at oppretting av faktura er på plass.
