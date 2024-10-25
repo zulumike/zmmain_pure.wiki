@@ -158,6 +158,7 @@ const gql = `
 > Commit
 > Fikset editinvoice, men bør nok testes mer.
 > Commit
+> deleteinvocie ok. Lagt inn sjekk for om faktura er bilagsført og faktura kan kun slettes hvis ikke.
 
 Gjenstår å teste og feilrette. Samt legge til forfallsdato i skjema og funksjon for bokføring og sending. 
 
