@@ -155,6 +155,9 @@ const gql = `
 
 * 25.10.2024
 > Fikset invoicelist og newinvoice
+> Commit
+> Fikset editinvoice, men bør nok testes mer.
+> Commit
 
 Gjenstår å teste og feilrette. Samt legge til forfallsdato i skjema og funksjon for bokføring og sending. 
 
