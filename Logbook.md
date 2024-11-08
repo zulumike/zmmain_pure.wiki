@@ -168,6 +168,10 @@ const gql = `
 * 08.11.2024
 > Lagt til funksjon for å opprette bilag når faktura bokføres, samt slette bilaget.
 > Problemer med at costLines ikke blir lagret.
+> Dette var tydeligvis fordi createCost funksjonen i dbfunctions.js setter costlines (og sum) til blank. Dette reflekterer tilbake til objektet fra CostInvoice funksjonen i editinvoice.js. Noe jeg finner merkelig. Men løste det uansett med å ikke sette disse verdiene til blank i dbfunctions.js, men heller sette disse verdiene i newcost.js der dette trengs.
+> Commit.
+> La til funksjon slik at ikke mulig å redigere skjema hvis faktura er bokført
+> Commit
 
 Når en faktura er bokført, må det sperres for å kunne endre faktura. Dette kan kanskje gjøres ved å deaktivere skjemaet(ene)
 
