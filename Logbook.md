@@ -161,13 +161,17 @@ const gql = `
 > deleteinvocie ok. Lagt inn sjekk for om faktura er bilagsført og faktura kan kun slettes hvis ikke.
 
 * 04.11.2024
-> La til funksjon for bokføring, men denne setter kun status bokført, samt endrer tekst.
-> Må legge til funksjon for å opprette bilag, samt for å annulere bilaget
+> La til funksjon for bokføring av faktura, men denne setter kun status bokført, samt endrer tekst.
+> Må legge til funksjon for å opprette bilag, samt for å annulere/slette bilaget
 > Commit
+
+* 08.11.2024
+> Lagt til funksjon for å opprette bilag når faktura bokføres, samt slette bilaget.
+> Problemer med at costLines ikke blir lagret.
 
 Når en faktura er bokført, må det sperres for å kunne endre faktura. Dette kan kanskje gjøres ved å deaktivere skjemaet(ene)
 
-Gjenstår å lage funksjon for bokføring og sending. 
+Gjenstår å lage funksjon for sending. 
 
 Må lage funksjon for å opprette faktura fra bilag. Men først lage selve faktura modulen tenker jeg, slik at oppretting av faktura er på plass.
 
