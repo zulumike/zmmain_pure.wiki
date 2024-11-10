@@ -178,7 +178,7 @@ const gql = `
 > Commit
 
 Desimal-tall vil ikke lagres. Noe i graphql som feiler. Ikke klart å finne noe særlig info om dette på nett enda.
-
+Fjerne noe console.log i editcost.js, samt un-comment reload på linje 19
 
 Når en faktura er bokført, må det sperres for å kunne endre faktura. Dette kan kanskje gjøres ved å deaktivere skjemaet(ene)
 
