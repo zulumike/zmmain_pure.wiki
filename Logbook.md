@@ -173,6 +173,13 @@ const gql = `
 > La til funksjon slik at ikke mulig å redigere skjema hvis faktura er bokført
 > Commit
 
+* 10.11.2024
+> Lagt til egenskap på nummer-felt i div skjema slik at man kan skrive inn med desimaler.
+> Commit
+
+Desimal-tall vil ikke lagres. Noe i graphql som feiler. Ikke klart å finne noe særlig info om dette på nett enda.
+
+
 Når en faktura er bokført, må det sperres for å kunne endre faktura. Dette kan kanskje gjøres ved å deaktivere skjemaet(ene)
 
 Gjenstår å lage funksjon for sending. 
