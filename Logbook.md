@@ -177,10 +177,17 @@ const gql = `
 > Lagt til egenskap på nummer-felt i div skjema slik at man kan skrive inn med desimaler.
 > Commit
 
-Desimal-tall vil ikke lagres. Noe i graphql som feiler. Ikke klart å finne noe særlig info om dette på nett enda.
-Fjerne noe console.log i editcost.js, samt un-comment reload på linje 19
+*11.11.2024
+> Gårsdagens commit action feilet. Dette pga jeg hadde førsøkt en npm update i forsøket på å løse desimal-problemet. Og da blir package-lock.json generert, noe som får byggingen til å tro det skal være en node-server der (eller noe sånt). Fjernet denne fila og build gikk fint.
+> Fant også ut at desimal-problemet gjelder kun lokalt og det fungerer i azure.
+> tok bort noen console.log.
+> Commit.
+> La til knapp og funksjon for å lage faktura fra ordre. Pluss la til informasjon om ordrenr i faktura-redigeringsbildet
+> Commit
 
-Når en faktura er bokført, må det sperres for å kunne endre faktura. Dette kan kanskje gjøres ved å deaktivere skjemaet(ene)
+Neste blir å lage egen side for å opprette faktura til flere kunder basert på et bilag.
+
+Desimal-tall vil ikke lagres. Noe i graphql som feiler. Ikke klart å finne noe særlig info om dette på nett enda. Gjelder kun lokalt. Det fungerer når pushet til azure.
 
 Gjenstår å lage funksjon for sending. 
 
