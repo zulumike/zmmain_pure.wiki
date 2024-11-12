@@ -177,7 +177,7 @@ const gql = `
 > Lagt til egenskap på nummer-felt i div skjema slik at man kan skrive inn med desimaler.
 > Commit
 
-*11.11.2024
+* 11.11.2024
 > Gårsdagens commit action feilet. Dette pga jeg hadde førsøkt en npm update i forsøket på å løse desimal-problemet. Og da blir package-lock.json generert, noe som får byggingen til å tro det skal være en node-server der (eller noe sånt). Fjernet denne fila og build gikk fint.
 > Fant også ut at desimal-problemet gjelder kun lokalt og det fungerer i azure.
 > tok bort noen console.log.
@@ -185,7 +185,13 @@ const gql = `
 > La til knapp og funksjon for å lage faktura fra ordre. Pluss la til informasjon om ordrenr i faktura-redigeringsbildet
 > Commit
 
-Neste blir å lage egen side for å opprette faktura til flere kunder basert på et bilag.
+* 12.11.2024
+> Opprettet ny side, costtoinvoice som har et skjema. Skjema er dynamisk og lister opp mulighet til å legge inn antall på alle kunder i systemet. I tillegg til pris pr enhet og fakturakommentar. Når antall på en kunde endres, kalkuleres div data og presenteres. Denne funksjonen legger også inn verdi i pris per enhet feltet. Man kan endre dette feltet. Det vises også info om hvor mange faktura og hvor mye som faktureres tilsammen.
+> Commit
+> Lagt til funksjonen for å opprette selve fakturaene. Det meste fungerer, men det er noe data som mangler i lagringen. Får feilmelding når jeg prøver å åpne faktura etterpå.
+> Commit
+
+Neste: Fikse feil i lagringen av faktura fra bilag. Samt legge til produktvalg i skjemaet, slik at det blir valgt en produkt
 
 Desimal-tall vil ikke lagres. Noe i graphql som feiler. Ikke klart å finne noe særlig info om dette på nett enda. Gjelder kun lokalt. Det fungerer når pushet til azure.
 
