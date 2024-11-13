@@ -191,19 +191,18 @@ const gql = `
 > Lagt til funksjonen for å opprette selve fakturaene. Det meste fungerer, men det er noe data som mangler i lagringen. Får feilmelding når jeg prøver å åpne faktura etterpå.
 > Commit
 
-Neste: Fikse feil i lagringen av faktura fra bilag. Samt legge til produktvalg i skjemaet, slik at det blir valgt en produkt
+* 13.11.2024
+> Fikset feil med lagring av faktura. Problemet var todelt: Måtte legge til produktvalg og lagre produkt-id. Samt dato var lagret i fullt format (inklusiv tid), så endret dette til kun å lagre dato.
+> Commit
+
+Gjenstår å lage funksjon for sending. Både faktura og ordrebekreftelse.
 
 Desimal-tall vil ikke lagres. Noe i graphql som feiler. Ikke klart å finne noe særlig info om dette på nett enda. Gjelder kun lokalt. Det fungerer når pushet til azure.
-
-Gjenstår å lage funksjon for sending. 
-
-Må lage funksjon for å opprette faktura fra bilag. Men først lage selve faktura modulen tenker jeg, slik at oppretting av faktura er på plass.
 
 Må legge inn redigering av firma. Nr-serie, adresse, epost, kontoplan m.m.
 
 Og kanskje knytte company til customer (og andre registre senere). Sette en egen egenskap på customer som heter company og sette inn company_id der.
 Må da sørge for unike id på alle registre på et vis....
 
-Tenker også å endre navigering slik at nav.js bruker getelementbyid istedenfor queryselector da det er mer effektivt. Må da legge til id på noen elementer.
-
 På customeredit, så kan det være greit å ha mulighet for å se ordrer, faktura og noen nøkkeltall etterhvert
+Pluss kunne ta ut regnskapstall
